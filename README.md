@@ -11,7 +11,7 @@ I am Mario, a Senior Software Developer, MLE & Data Scientist. My diverse backgr
 - [GeolegalTech](https://geolegaltech.de/) -> Head of Software Development & Data Science.
 - [Finerio Connect](https://finerioconnect.com/en) -> Senior Software Developer & Machine Learning Engineer.
 - [Brain Research](https://brain-research.com/) -> Co-Lead Software Architecture, Data and Machine Learning.
-- [GESIS](https://www.gesis.org/en/institute/staff/person/mario.ramirez) -> Software Research Software Engineer & Data Architect.
+- [GESIS](https://www.gesis.org/en/institute/staff/person/mario.ramirez) -> Research Software Engineer & Data Architect.
 
 ## Spin-Off 🎋
 I am building a spin-off of my research.
